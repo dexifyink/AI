@@ -1,0 +1,1 @@
+2025-08-03 17:02:10,965 - web_ui - ERROR - Error starting web UI: module 'gradio' has no attribute 'Box'
